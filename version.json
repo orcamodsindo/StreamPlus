@@ -1,6 +1,6 @@
 {
   "versionCode": 50,
-  "versionName": "5.0.0",
-  "notes": "- Penambahan Fitur Zoom pada Komik\n- Perbaikan Bug dan Improvisasi\n- Aplikasinya belum Rilis, Harap Menunggu.",
+  "versionName": "5.0.1",
+  "notes": "- Penambahan Fitur Zoom pada Komik\n- Penambahan Provider Kazefuri di Label Donghua\n- Perbaikan Bug Video pada provider Yunshan\n- Perbaikan Bug dan hal lainnya.",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
