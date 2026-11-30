@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "5.0.2",
-  "notes": "- Perbaikan Bug dan hal lainnya.",
+  "versionCode": 52,
+  "versionName": "5.2.0",
+  "notes": "- Penambahan fitur Auto Resume Komik\n- Penambahan Provider Special Film Indonesia.",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
