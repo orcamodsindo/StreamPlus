@@ -1,6 +1,6 @@
 {
   "versionCode": 52,
-  "versionName": "5.2.0",
-  "notes": "- Penambahan fitur Auto Resume Komik\n- Penambahan Provider Special Film Indonesia.",
+  "versionName": "5.2.2",
+  "notes": "- Penambahan provider DramaHQ pada label Film & Drama\n- Perubahan Provider Moviebox.",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
