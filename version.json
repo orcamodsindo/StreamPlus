@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "5.2.2",
-  "notes": "- Penambahan provider DramaHQ pada label Film & Drama\n- Perubahan Provider Moviebox.",
+  "versionCode": 55,
+  "versionName": "5.5.0",
+  "notes": "- Penambahan provider Layarkaca21\n- Perbaikan UI dan UX Aplikasi.\n- Perbaikan Tampilan di Bagian Musik dan Player\n- Perubahan Fitur Nobar di Komunitas -> Beranda",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
