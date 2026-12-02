@@ -1,6 +1,6 @@
 {
   "versionCode": 55,
-  "versionName": "5.5.0",
-  "notes": "- Penambahan provider Layarkaca21\n- Perbaikan UI dan UX Aplikasi.\n- Perbaikan Tampilan di Bagian Musik dan Player\n- Perubahan Fitur Nobar di Komunitas -> Beranda\n- Penambahan Provider IndoWebNovel di bagian Reader.",
+  "versionName": "5.5.1",
+  "notes": "- Penambahan Virtual Keyboard pada Tampilan AndroidTV\n- Nobar sekarang sudah di dalam Detail Judul.\n- Semua UI/UX di buat lebih rapi dan elegan\n- Penambahan 1 macam provider pada Konten 18+.",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
