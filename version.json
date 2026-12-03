@@ -1,6 +1,6 @@
 {
   "versionCode": 55,
-  "versionName": "5.5.1",
-  "notes": "- Penambahan Virtual Keyboard pada Tampilan AndroidTV\n- Nobar sekarang sudah di dalam Detail Judul.\n- Semua UI/UX di buat lebih rapi dan elegan\n- Penambahan 1 macam provider pada Konten 18+.",
+  "versionName": "5.5.5",
+  "notes": "- Perbaikan UI/UX agar lebih baik\n- Penambahan Provider Novel Ringan.",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
