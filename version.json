@@ -1,6 +1,6 @@
 {
   "versionCode": 56,
-  "versionName": "5.6.2",
-  "notes": "- Penambahan Provider NovelToon pada Label Reader",
+  "versionName": "5.6.8",
+  "notes": "- Perbaikan Provider Kuronime yang rusak\n- Perbaikan UI/UX yang lebih rapi",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
