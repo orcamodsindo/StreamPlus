@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "5.7.2",
-  "notes": "- Perbaikan masalah suara pada Provider Kuronime",
+  "versionCode": 60,
+  "versionName": "6.0.0",
+  "notes": "- Perbaikan Semua aspek UI dan UX\n- Penambahan Drama Pendek hanya untuk member Donasi",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
