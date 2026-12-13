@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "6.0.0",
-  "notes": "- Perbaikan Semua aspek UI dan UX\n- Penambahan Drama Pendek hanya untuk member Donasi",
+  "versionCode": 61,
+  "versionName": "6.1.0",
+  "notes": "- Perbaikan Provider Kiryuu bagian Komik\n- Improvisasi Aplikasi agar lebih lancar waktu Menonton",
   "apkUrl": "https://raw.githubusercontent.com/orcamodsindo/StreamPlus/main/StreamPlus.apk"
 }
